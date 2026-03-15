@@ -1,0 +1,57 @@
+
+============================================================
+  YOUTUBE CHANNEL ANOMALY DETECTION REPORT
+============================================================
+Channel Analysed : MrBeast
+Videos Analysed  : 50
+Date Generated   : 2026-03-15 22:32
+
+------------------------------------------------------------
+CHANNEL OVERVIEW
+------------------------------------------------------------
+Average Views per Video    : 230,317,980
+Average Likes per Video    : 5,305,100
+Average Comments per Video : 64,781
+
+------------------------------------------------------------
+ANOMALY DETECTION SUMMARY (Z-score threshold > 2)
+------------------------------------------------------------
+Videos with anomalous views    : 3
+Videos with anomalous likes    : 3
+Videos with anomalous comments : 1
+Total flagged videos           : 4
+
+------------------------------------------------------------
+FLAGGED VIDEOS
+------------------------------------------------------------
+
+Title      : I Tipped A Pizza Delivery Driver A Car
+Published  : 2023-10-12
+Views      : 689,061,670
+Likes      : 26,747,191
+Comments   : 35,399
+Flagged for: VIEWS, LIKES
+------------------------------------------------------------
+Title      : The World's Fastest Cleaners
+Published  : 2024-04-25
+Views      : 718,250,263
+Likes      : 26,471,513
+Comments   : 43,742
+Flagged for: VIEWS, LIKES
+------------------------------------------------------------
+Title      : 50 YouTubers Fight For $1,000,000
+Published  : 2024-07-13
+Views      : 448,822,161
+Likes      : 9,679,703
+Comments   : 349,623
+Flagged for: COMMENTS
+------------------------------------------------------------
+Title      : Spot The Fake Animal For $10,000
+Published  : 2024-07-19
+Views      : 636,480,514
+Likes      : 17,263,989
+Comments   : 29,450
+Flagged for: VIEWS, LIKES
+------------------------------------------------------------
+
+END OF REPORT
